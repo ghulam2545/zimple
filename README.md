@@ -28,7 +28,12 @@ Add the following to `package.json`:
 
 ```json
 {
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.23.12",
+    "typescript": "^5.3.3"
+  }
 }
 ```
 
